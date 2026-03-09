@@ -8,7 +8,7 @@
     <main class="z-10 flex flex-col items-start max-w-2xl w-full px-8 gap-6">
       <div class="flex items-center gap-3 text-lg md:text-xl w-full">
         <div class="flex items-center gap-0 opacity-90 select-none">
-          <span class="text-terminal-green font-bold">user@portfolio</span>
+          <span class="text-terminal-green font-bold">mark@portfolio</span>
           <span class="text-slate-400">:</span>
           <span class="text-terminal-blue font-bold">~</span>
           <span class="text-slate-400">$</span>
@@ -18,16 +18,16 @@
 
       <div class="flex flex-col gap-1 pl-0 mb-4">
         <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-syntax-func">
-          Alex Chen
+          Mark Takatsuka
         </h1>
         <p class="text-xl md:text-2xl text-syntax-string font-medium mt-2">
-          Computer Scientist
+          Software Engineer
         </p>
       </div>
 
       <div class="flex items-center gap-3 text-lg md:text-xl w-full">
         <div class="flex items-center gap-0 opacity-90 select-none">
-          <span class="text-terminal-green font-bold">user@portfolio</span>
+          <span class="text-terminal-green font-bold">mark@portfolio</span>
           <span class="text-slate-400">:</span>
           <span class="text-terminal-blue font-bold">~</span>
           <span class="text-slate-400">$</span>

@@ -26,7 +26,7 @@
     </div>
     
     <div class="flex items-center gap-1 px-4 py-1 text-xs text-slate-500 bg-editor-bg border-b border-border-color/50">
-      <span>alex-portfolio</span>
+      <span>mark-portfolio</span>
       <span class="material-symbols-outlined text-sm">chevron_right</span>
       <span>{{ activeFileId }}</span>
     </div>
@@ -42,59 +42,49 @@
           <div class="markdown-content font-sans" ref="contentContainer">
             <template v-if="activeFileId === 'README.md'">
               <h1 class="flex items-center gap-3">
-                <span class="text-primary font-mono text-4xl">Hi, I'm Alex Chen</span>
+                <span class="text-primary font-mono text-4xl">Hi, I'm Mark Takatsuka</span>
                 <span class="material-symbols-outlined text-3xl text-yellow-400 animate-pulse">waving_hand</span>
               </h1>
               
               <p class="text-xl text-slate-300">
-                Creative Developer & UI/UX Designer specialized in building exceptional digital experiences.
+                Software Engineer, specializing in Vector Databases, Microservices, and Distributed Computing.
               </p>
               
               <div class="mb-6 leading-[24px]">
-                <span class="inline-block px-2 mr-2 bg-blue-500/10 text-blue-400 border border-blue-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">React</span>
-                <span class="inline-block px-2 mr-2 bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">JavaScript</span>
-                <span class="inline-block px-2 mr-2 bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">Tailwind</span>
-                <span class="inline-block px-2 mr-2 bg-green-500/10 text-green-400 border border-green-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">Node.js</span>
-                <span class="inline-block px-2 mr-2 bg-purple-500/10 text-purple-400 border border-purple-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">Figma</span>
+                <span class="inline-block px-2 mr-2 bg-blue-500/10 text-blue-400 border border-blue-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">C#</span>
+                <span class="inline-block px-2 mr-2 bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">Vector Databases</span>
+                <span class="inline-block px-2 mr-2 bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">Python</span>
+                <span class="inline-block px-2 mr-2 bg-green-500/10 text-green-400 border border-green-500/20 rounded text-xs font-mono" style="line-height: 22px; height: 24px; vertical-align: top; box-sizing: border-box;">AWS</span>
               </div>
               
               <h2>🚀 About Me</h2>
               <p>
-                I'm a passionate developer with a knack for turning complex problems into simple, beautiful, and intuitive designs. Currently building the future of web applications.
+                I'm a passionate software engineer with a knack for turning complex problems into scalable, reliable, and efficient solutions. Currently building backend infrastructure.
               </p>
               
               <ul class="list-none pl-0 mt-6 mb-6 font-mono text-sm text-slate-400">
                 <li class="flex items-center gap-2 h-[24px]">
-                  <span class="material-symbols-outlined text-green-400 text-sm">check_circle</span>
-                  <span>Based in San Francisco, CA</span>
+                  <span class="material-symbols-outlined text-blue-400 text-sm">work</span>
+                  <span>Software Engineer at Cognitiv</span>
                 </li>
                 <li class="flex items-center gap-2 h-[24px]">
-                  <span class="material-symbols-outlined text-blue-400 text-sm">work</span>
-                  <span>Senior Frontend Engineer at TechCorp</span>
+                  <span class="material-symbols-outlined text-blue-400 text-sm">history_edu</span>
+                  <span>Previous: Software Engineer at IBM</span>
                 </li>
                 <li class="flex items-center gap-2 h-[24px]">
                   <span class="material-symbols-outlined text-purple-400 text-sm">school</span>
-                  <span>MS Computer Science, Stanford</span>
+                  <span>B.S. in Computer Science, RIT</span>
                 </li>
               </ul>
               
               <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 <div class="bg-sidebar-bg border border-border-color rounded-lg p-[23px] h-[144px] box-border hover:border-slate-500 transition-colors cursor-pointer group">
                   <div class="flex items-center justify-between h-[24px] mb-[24px]">
-                    <span class="text-blue-400 font-mono text-sm">latest-project</span>
-                    <span class="material-symbols-outlined text-slate-500 group-hover:text-white transition-colors">arrow_outward</span>
+                    <span class="text-blue-400 font-mono text-sm">project</span>
+                    <span class="material-symbols-outlined text-slate-500">pending</span>
                   </div>
-                  <h3 class="text-slate-200 font-medium h-[24px] leading-[24px] m-0 overflow-hidden whitespace-nowrap text-ellipsis">E-Commerce Dashboard</h3>
-                  <p class="text-slate-400 text-sm h-[48px] leading-[24px] m-0 overflow-hidden" style="margin-bottom: 0;">A full-stack analytics dashboard for online retailers featuring real-time data visualization.</p>
-                </div>
-                
-                <div class="bg-sidebar-bg border border-border-color rounded-lg p-[23px] h-[144px] box-border hover:border-slate-500 transition-colors cursor-pointer group">
-                  <div class="flex items-center justify-between h-[24px] mb-[24px]">
-                    <span class="text-green-400 font-mono text-sm">open-source</span>
-                    <span class="material-symbols-outlined text-slate-500 group-hover:text-white transition-colors">arrow_outward</span>
-                  </div>
-                  <h3 class="text-slate-200 font-medium h-[24px] leading-[24px] m-0 overflow-hidden whitespace-nowrap text-ellipsis">React-Grid-System</h3>
-                  <p class="text-slate-400 text-sm h-[48px] leading-[24px] m-0 overflow-hidden" style="margin-bottom: 0;">Lightweight responsive grid component library downloaded 10k+ times on NPM.</p>
+                  <h3 class="text-slate-200 font-medium h-[24px] leading-[24px] m-0 overflow-hidden whitespace-nowrap text-ellipsis">Writeup in Progress</h3>
+                  <p class="text-slate-400 text-sm h-[48px] leading-[24px] m-0 overflow-hidden" style="margin-bottom: 0;">Details coming soon.</p>
                 </div>
               </div>
               
@@ -104,17 +94,13 @@
               </p>
               
               <div class="flex gap-4 mb-6 font-mono text-sm h-[24px]">
-                <a class="flex items-center gap-2 text-slate-400 hover:text-white transition-colors h-[24px]" href="#">
-                  <span class="material-symbols-outlined text-base">mail</span>
-                  hello@alexchen.dev
-                </a>
-                <a class="flex items-center gap-2 text-slate-400 hover:text-white transition-colors h-[24px]" href="#">
+                <a class="flex items-center gap-2 text-slate-400 hover:text-white transition-colors h-[24px]" href="https://github.com/Takatsuka-Mark" target="_blank">
                   <span class="material-symbols-outlined text-base">link</span>
-                  github.com/alex
+                  github.com/Takatsuka-Mark
                 </a>
-                <a class="flex items-center gap-2 text-slate-400 hover:text-white transition-colors h-[24px]" href="#">
+                <a class="flex items-center gap-2 text-slate-400 hover:text-white transition-colors h-[24px]" href="https://www.linkedin.com/in/mark-takatsuka" target="_blank">
                   <span class="material-symbols-outlined text-base">group</span>
-                  linkedin.com/in/alex
+                  linkedin.com/in/mark-takatsuka
                 </a>
               </div>
             </template>

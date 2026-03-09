@@ -17,7 +17,7 @@
     </div>
     
     <div class="flex items-center gap-4">
-      <div class="text-xs text-slate-500 font-mono hidden md:block">alex-chen-portfolio [SSH: remote]</div>
+      <div class="text-xs text-slate-500 font-mono hidden md:block">mark-takatsuka-portfolio [SSH: remote]</div>
       <div class="flex gap-2 ml-4">
         <div class="size-3 rounded-full bg-yellow-500/80 hover:bg-yellow-500 cursor-pointer"></div>
         <div class="size-3 rounded-full bg-green-500/80 hover:bg-green-500 cursor-pointer"></div>
